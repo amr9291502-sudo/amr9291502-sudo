@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Hi, I'm Amr 👋
+# Hi, I'm Mohamed 👋
 
 ### Computer Science & Artificial Intelligence Student
 **AI & Data Science · Machine Learning · Software Engineering**
